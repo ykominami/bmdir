@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "bmdir",
+  "description": "ブックマークフォルダの診断・保守・フォルダのみコピー",
+  "version": "0.1.0",
+  "permissions": ["bookmarks"],
+  "action": {
+    "default_title": "bmdir",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

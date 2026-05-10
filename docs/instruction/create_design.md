@@ -1,0 +1,1 @@
+docs/req/req.md に基づいて、Chromeの機能拡張(bmdir)のクラス別の外部仕様書をMarkdown形式で、docs/designの下に、作成して。

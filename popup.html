@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>bmdir</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app-root">
+      <div class="row display-target">
+        <label class="lbl">反映先:</label>
+        <label><input type="radio" name="displayTarget" value="source" checked /> コピー元表示欄</label>
+        <label><input type="radio" name="displayTarget" value="destination" /> コピー先表示欄</label>
+      </div>
+      <div class="row fields-vertical">
+        <label class="stack">
+          <span class="lbl">コピー元</span>
+          <input id="field-source" type="text" readonly tabindex="-1" />
+        </label>
+        <label class="stack">
+          <span class="lbl">コピー先</span>
+          <input id="field-destination" type="text" readonly tabindex="-1" />
+        </label>
+      </div>
+      <div class="row copy-mode">
+        <span class="lbl">複製モード:</span>
+        <label><input type="radio" name="copyMode" value="A" /> フォルダのみコピー A</label>
+        <label><input type="radio" name="copyMode" value="B" checked /> フォルダのみコピー B</label>
+      </div>
+      <div id="folder-tree" class="folder-tree" role="tree"></div>
+      <div id="message-panel" class="message-panel"></div>
+      <div class="row actions">
+        <button type="button" id="btn-maintain-source">コピー元保守</button>
+        <button type="button" id="btn-maintain-dest">コピー先保守</button>
+        <button type="button" id="btn-run">実行</button>
+        <button type="button" id="btn-cancel">キャンセル</button>
+      </div>
+    </div>
+    <script type="module" src="src/popupBootstrap.js"></script>
+  </body>
+</html>
